@@ -1,0 +1,9 @@
+Package: com.trakovBest.iconscaler
+Name: Iconscaler
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: A simple tweak to scale home screen icons on iOS 18+ (rootless/roothide).
+Maintainer: tgVartimov
+Author: tgVartimov
+Section: Tweaks
+Depends: mobilesubstrate, firmware (>= 18.0)
