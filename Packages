@@ -8,7 +8,7 @@ Author: trakov
 Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 18.0)
 Installed-Size: 152
-Filename: ./com.trakov.iconscaler_1.0.0-1+debug_iphoneos-arm64e.deb
+Filename: ./IconScaler.deb
 Size: 4958
 SHA256: 8cf6f5fd0dc61639d85492a5a62abf026d7da4af4bdfb8ac5b7a4598df9bdde1
 Icon: https://trakovrepo.github.io/trakov/22F31247-964E-4833-991E-F30028B197C6.png
