@@ -1,6 +1,6 @@
 Package: com.trakov.iconscaler
 Name: IconScaler
-Version: 1.0.0-1+debug
+Version: 1.0.0-2+debug
 Architecture: iphoneos-arm64e
 Description: A powerful tweak to resize your iOS 18 home screen icons.
 Maintainer: trakov
@@ -9,6 +9,6 @@ Section: Tweaks
 Depends: mobilesubstrate, firmware (>= 18.0)
 Installed-Size: 152
 Filename: ./IconScaler.deb
-Size: 4958
-SHA256: 8cf6f5fd0dc61639d85492a5a62abf026d7da4af4bdfb8ac5b7a4598df9bdde1
+Size: 4942
+SHA256: 427bdf53b2230cd60a804b6507db543b3c03a90c758985175b4cd8a1ae3da570
 Icon: https://trakovrepo.github.io/trakov/22F31247-964E-4833-991E-F30028B197C6.png
